@@ -1,11 +1,19 @@
 # VISION CREATION Dashboard
 
-Static Vercel deployment package for the standalone HTML dashboard.
+Standalone HTML dashboard for Vercel.
 
-## Deploy
-1. Extract this ZIP file.
-2. Import the extracted project into Vercel (or upload it using the Vercel CLI).
-3. Use the project root as the deployment root. No build command is required.
-4. Set the output directory to `public` if Vercel asks for one.
+## Deploy on Vercel
 
-The dashboard stores data in the browser's localStorage. This package does not include a cloud database, server-side authentication, or cross-device synchronization.
+1. Import this GitHub repository into Vercel.
+2. Set the Root Directory to `./`.
+3. Select **Other** as the Framework Preset.
+4. Leave the Build Command empty.
+5. Leave the Output Directory empty (do not enter `public`).
+6. Leave the Install Command empty.
+7. Deploy.
+
+The site entry point is `index.html` in the repository root. No package installation or build step is required.
+
+## Data storage
+
+The dashboard stores records in the browser's `localStorage`. This standalone version does not include a cloud database, server-side authentication, or cross-device synchronization.
